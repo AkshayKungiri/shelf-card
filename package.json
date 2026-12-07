@@ -1,0 +1,11 @@
+{
+  "name": "shelf-card",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "sass src/style.scss block/style.css --style=expanded --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}
